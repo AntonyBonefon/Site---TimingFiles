@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timing files</title>
+</head>
+    <meta charset="UTF=8">
+    <meta name="viewport" content="width-devide-width, initial-scale=1.8">
+    <title>TmningFiles</title>
+    <style>
+        
+        
+        body {
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: sans-serif;
+
+        }
+
+.container-link {
+
+
+    text-decoration: none; /* Remove o sublinhado de tudo */
+            color: black;
+            display: flex;
+            flex-direction: column; /* Coloca um em cima do outro */
+            align-items: center;    /* Centraliza os textos */
+
+}
+    .titulo {
+
+        font-size: 4rem; /* Tamanho maior para o nome do site */
+        margin: 0;       /* Remove espaços extras */
+
+    }
+
+    .subtitulo {
+            font-size: 1.2rem; /* Tamanho menor para a instrução */
+            margin-top: 10px;  /* Espaço entre o título e a frase */
+            color: #555;       /* Cor um pouco mais clara para destaque */
+        }
+
+
+    </style>
+
+
+<body>
+    <body>
+
+        <a href="file:///C:/Users/ANTONYGON%C3%87ALVESBONEF/Desktop/Internet%20Explorer/Meu%20site/Untitled-1.html" class="container-link">
+            <h1 class="titulo">TimingFiles</h1>
+            <span class="subtitulo">Clique para acessar a página</span>
+        </a>
+</body>
+</html>
